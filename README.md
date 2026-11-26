@@ -12,11 +12,11 @@
  '----------------'  '----------------'  '----------------'  '----------------'  '----------------'  '----------------'  '----------------'  '----------------' 
                                                      
 ```
-## Hello! 👋
+# Hello! 👋
 
 I'm **Duncan Maina**, a passionate **Java Junior Developer** from **Chuka, Kenya**. I love building efficient and scalable applications, and I'm excited to share my projects and skills with you!
 
-## About Me
+# About Me
 
 I am a junior developer with a strong focus on Java programming. My journey in coding began with a passion for technology and problem-solving. I enjoy learning new technologies and applying them to real-world projects. Currently based in Chuka, Kenya, I am always on the lookout for opportunities to grow and collaborate on exciting projects.
 
